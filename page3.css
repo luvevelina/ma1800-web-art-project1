@@ -1,0 +1,214 @@
+<<<<<<< HEAD
+body{
+
+    background-color: antiquewhite;
+}
+
+.message {
+
+    text-align: center;
+    color: grey;
+    padding-top: 10%;
+    font-family: monospace;
+    font-size: 1rem;
+    
+}
+
+.no1, .no2, .no3, .no4, .no5,
+ .no6, .no7, .no8, .no9, .no10, .mat,
+  .five, .end {
+
+    opacity: 0;
+    animation: show 7s ease-in-out alternate-reverse;
+
+}
+
+.no1 {
+
+    animation-delay: 0s;
+
+}
+
+.no2 {
+
+    animation-delay: 3s;
+
+}
+
+.no3 {
+
+    animation-delay: 10s;
+}
+
+.end {
+
+    animation-delay: 12s;
+}
+
+.no4 {
+
+    animation-delay: 14s;
+
+}
+
+.no5 {
+
+    animation-delay: 18s;
+
+}
+
+.no6 {
+
+    animation-delay: 22s;
+
+}
+
+.no7 {
+
+    animation-delay: 26s;
+
+}
+
+.five {
+
+    animation-delay: 28s;
+
+}
+
+.no8 {
+
+    animation-delay: 32s;
+
+}
+
+.no9 {
+
+    animation-delay: 36s;
+
+}
+
+.no10 {
+
+    animation-delay: 40s;
+
+}
+
+.mat {
+
+    animation-delay: 42s;
+}
+
+@keyframes show {
+
+ 0%{ opacity: 0;}
+ 75% { opacity: 1;}
+ 100% { opacity: 0;}
+
+=======
+body{
+
+    background-color: antiquewhite;
+}
+
+.message {
+
+    text-align: center;
+    color: grey;
+    padding-top: 10%;
+    font-family: monospace;
+    font-size: 1rem;
+    
+}
+
+.no1, .no2, .no3, .no4, .no5,
+ .no6, .no7, .no8, .no9, .no10, .mat,
+  .five, .end {
+
+    opacity: 0;
+    animation: show 7s ease-in-out alternate-reverse;
+
+}
+
+.no1 {
+
+    animation-delay: 0s;
+
+}
+
+.no2 {
+
+    animation-delay: 3s;
+
+}
+
+.no3 {
+
+    animation-delay: 10s;
+}
+
+.end {
+
+    animation-delay: 12s;
+}
+
+.no4 {
+
+    animation-delay: 14s;
+
+}
+
+.no5 {
+
+    animation-delay: 18s;
+
+}
+
+.no6 {
+
+    animation-delay: 22s;
+
+}
+
+.no7 {
+
+    animation-delay: 26s;
+
+}
+
+.five {
+
+    animation-delay: 28s;
+
+}
+
+.no8 {
+
+    animation-delay: 32s;
+
+}
+
+.no9 {
+
+    animation-delay: 36s;
+
+}
+
+.no10 {
+
+    animation-delay: 40s;
+
+}
+
+.mat {
+
+    animation-delay: 42s;
+}
+
+@keyframes show {
+
+ 0%{ opacity: 0;}
+ 75% { opacity: 1;}
+ 100% { opacity: 0;}
+
+>>>>>>> 77c35c9a46bc667fe8330afa3dfb5c2684d9274e
+}
