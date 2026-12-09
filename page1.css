@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 /* background */
 body {
 
@@ -97,69 +97,3 @@ body {
     100% {opacity: 1; pointer-events: visible;}
 }
 
-=======
-/* background */
-body {
-
-    max-width: 1200px;
-    max-height: 500px;
-    margin: 0;
-    background-size: cover;
-    background-image: url("assets/face2.gif");
-    animation: bgchange 10s infinite alternate;
-  
-    
-}
-
-@keyframes bgchange {
-
-    0% { background-image: url(assets/face2.gif);}
-    100% { background-image: url("assets/face3.gif");}
-
-}
-
-
-/* text  */
-
-
-.text p {
-
-    position: absolute;
-    font-family: monospace;
-    text-align: center;
-    padding: 0.2rem 0.5rem;
-    text-shadow: 4px 4px 0 black;
-    animation: flash 10s infinite  both;
-    z-index: 100;
-}
-
-.text .p1 { top: 20%; left: 4%; font-size: 6rem; rotate: 8deg;}
-.text .p2 { top: 47%; left: 55%; font-size: 2rem; rotate: -12deg; animation-delay: 5s;}
-.text .p3 { top: 62%; left: 35%; font-size: 4rem; rotate: -2deg; animation-delay: 10;}
-.text .p4 { top: 80%; left: 80%; font-size: 3rem; rotate: 4deg; animation-delay: 15s;}
-.text .p5 { top: 97%; left: 72%; font-size: 2rem; rotate: 2deg; animation-delay: 20s;}
-.text .p6 { top: 10%; left: 75%; font-size: 6rem; rotate: 10deg; animation-delay: 25s;}
-.text .p7 { top: 52%; left: 98%; font-size: 5rem; rotate: -3deg; animation-delay: 30s;}
-.text .p8 { top: 92%; left: 40%; font-size: 3rem; rotate: 2deg; animation-delay: 35s;}
-.text .p9 { top: 40%; left: 62%; font-size: 2rem; animation-delay: 40s;}
-.text .p10 { top: 20%; left: 80%; font-size: 4rem; animation-delay: 45s;}
-.text .p11 { top: 85%; left: 35%; font-size: 3rem; animation-delay: 50s;}
-.text .p12 { top: 8%; left: 60%; font-size: 2rem; animation-delay: 55s;}
-.text .p13 { top: 58%; left: 62%; font-size: 4rem; animation-delay: 60s;}
-.text .p14 { top: 30%; left: 2%; font-size: 2rem; animation-delay: 65s;}
-.text .p15 { top: 75%; left: 42%; font-size: 3rem; animation-delay: 70s;}
-.text .p16 { top: 45%; left: 20%; font-size: 5rem; animation-delay: 75s;}
-.text .p17 { top: 20%; left: 80%; font-size: 6rem; animation-delay: 80s;}
-
-
-
-@keyframes flash {
-
- 0% { opacity: 0;}
- 25% { opacity: 1; color: red;}
- 50% { opacity: 0;}
- 75% { opacity: 1;}
- 100% { opacity: 0;}
-
-}
->>>>>>> 77c35c9a46bc667fe8330afa3dfb5c2684d9274e
